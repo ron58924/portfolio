@@ -16,7 +16,7 @@ export const profile = {
   // With a key, "Send message" delivers straight to your inbox. Without one, it opens Gmail instead.
   formAccessKey: 'a0b831d2-17fe-41b0-b428-c0b05e00c9e6',
   githubHandle: '@ron58924',
-  resume: '/resume.pdf', // put resume.pdf in the public/ folder
+  resume: '/Natthaphon_Wutthiphok_Resume.pdf', // put resume.pdf in the public/ folder
   photo: '/profile.jpg', // put photo.jpg in the public/ folder
 }
 
