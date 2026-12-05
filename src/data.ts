@@ -12,6 +12,8 @@ export const profile = {
   email: 'Natthaphon.Wutthiphok@gmail.com',
   phone: '061-470-4392',
   github: 'https://github.com/ron58924',
+  linkedin: 'https://www.linkedin.com/in/natthaphon-w/',
+  site: 'https://natthaphon-w.vercel.app/',
   // Free key from https://web3forms.com (enter your email, the key arrives by email).
   // With a key, "Send message" delivers straight to your inbox. Without one, it opens Gmail instead.
   formAccessKey: 'a0b831d2-17fe-41b0-b428-c0b05e00c9e6',

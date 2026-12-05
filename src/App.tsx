@@ -46,6 +46,9 @@ const Icon = {
   moon: (
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5" /></svg>
   ),
+  linkedin: (
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7" /></svg>
+  ),
   menu: (
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
   ),
@@ -156,6 +159,7 @@ function Nav() {
           <a key={l.href} href={l.href} onClick={() => setMenuOpen(false)} tabIndex={menuOpen ? 0 : -1}>{l.label}</a>
         ))}
         <a href={profile.github} target="_blank" rel="noreferrer" tabIndex={menuOpen ? 0 : -1}>GitHub</a>
+        <a href={profile.linkedin} target="_blank" rel="noreferrer" tabIndex={menuOpen ? 0 : -1}>LinkedIn</a>
       </nav>
     </header>
   )
@@ -440,6 +444,7 @@ function Contact() {
           <p className="edu__label">Find me</p>
           <div className="socials">
             <a className="square-btn" href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub">{Icon.github}</a>
+            <a className="square-btn" href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn">{Icon.linkedin}</a>
             <a className="square-btn" href={gmailLink()} target="_blank" rel="noreferrer" aria-label="Email me">{Icon.mail}</a>
             <a className="square-btn" href={`tel:${profile.phone.replace(/-/g, '')}`} aria-label={`Call ${profile.phone}`}>{Icon.phone}</a>
           </div>
