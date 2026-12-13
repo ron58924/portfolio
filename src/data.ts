@@ -39,7 +39,7 @@ export const education = {
 }
 
 export const skills = [
-  { group: 'Languages', items: ['JavaScript', 'TypeScript', 'SQL', 'HTML/CSS'] },
+  { group: 'Languages', items: ['Python', 'JavaScript', 'TypeScript', 'SQL', 'HTML/CSS'] },
   { group: 'Frameworks', items: ['React', 'Node.js', 'Express'] },
   { group: 'Database & tools', items: ['Oracle', 'Git', 'GitHub', 'Godot'] },
 ]
